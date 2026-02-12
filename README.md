@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 Automate
 
 **Automate** is a modular, microservices-based **workflow automation platform** that enables users to configure event-driven workflows with ease. Built for developers and teams, Automate allows orchestration of tasks across multiple services via an intuitive React frontend and a scalable Node.js backend.
@@ -173,3 +174,6 @@ in the Software without restriction...
 For queries or support, open an issue or reach out via GitHub [@viveak910](https://github.com/viveak910).
 
 ---
+=======
+# Automate
+>>>>>>> ad1eaa1ee799d68b225b4388dcaca762fe9701f9
